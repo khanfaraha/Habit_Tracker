@@ -46,7 +46,24 @@ A modern, cross-platform habit tracking application built with Flutter that help
 
 ## 📱 Screenshots
 
-*[Screenshots will be added here]*
+
+![1](https://github.com/user-attachments/assets/668e6628-07fe-4f3e-8366-3ff7908e5865)
+![2](https://github.com/user-attachments/assets/726180b9-741d-4f33-b04d-b62f42d6aab7)
+![3](https://github.com/user-attachments/assets/00852e8d-1fed-4307-9cf3-11cdad477d04)
+![4](https://github.com/user-attachments/assets/b528019d-e16f-40e1-b184-79510d0634d7)
+![5](https://github.com/user-attachments/assets/1f7f5f56-72e1-4962-8107-4b6d32f818e6)
+![6](https://github.com/user-attachments/assets/f548c167-0ba0-446a-bff8-27aa50082c8f)
+![7](https://github.com/user-attachments/assets/2e85f7d4-0ea1-40f0-b383-c4405103b304)
+![8](https://github.com/user-attachments/assets/5f76b94d-98db-4c9e-8404-027be93ef010)
+![9](https://github.com/user-attachments/assets/93130007-6e10-4584-bc03-793ef87ee59d)
+![10](https://github.com/user-attachments/assets/a608185f-44d0-4432-9f42-a9e10dfaba23)
+![11](https://github.com/user-attachments/assets/93abeb49-5fe4-4633-901b-0b87deee8b7e)
+![12](https://github.com/user-attachments/assets/bb66e7b3-a91b-4264-b01d-e52b934527e3)
+![13](https://github.com/user-attachments/assets/5faf60ed-643f-427c-8003-83e34cc27c1e)
+![14](https://github.com/user-attachments/assets/88b43aa3-aa37-481b-afc7-1b244459dd40)
+![15](https://github.com/user-attachments/assets/256a9c39-598a-4684-b158-09e42b689976)
+![16](https://github.com/user-attachments/assets/6789a848-4bfb-4fd4-aa13-903043dbe83f)
+
 
 ## 🏗️ Project Structure
 
@@ -226,10 +243,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Material Design**: For design guidelines and inspiration
 
 ## 📞 Support
-
-- **Issues**: [GitHub Issues](https://github.com/yourusername/habit_tracker/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/habit_tracker/discussions)
-- **Email**: support@yourdomain.com
+- **Email**: farahakhan518@gmail.com
 
 ## 🔮 Roadmap
 
